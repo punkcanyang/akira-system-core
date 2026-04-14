@@ -1,0 +1,31 @@
+{
+  "upstream": {
+    "description": "Core 依赖的上游组件（无硬依赖，自身为最底层）",
+    "skills": []
+  },
+  "downstream": {
+    "description": "消费 Core 定义的坐标轴和偏移规则的 skills",
+    "skills": [
+      "akira-system-drug-skill-lab",
+      "akira-system-eva",
+      "akira-system-autoresearch",
+      "akira-person-*",
+      "akira-lsd",
+      "akira-datura",
+      "akira-amphetamine",
+      "akira-ketamine"
+    ]
+  },
+  "sibling": {
+    "description": "同层级的系统 skills，共享 Core 底盘",
+    "skills": [
+      "akira-system-drug-skill-lab",
+      "akira-system-eva",
+      "akira-system-autoresearch"
+    ]
+  },
+  "entry_points": {
+    "soul_md": "<!-- AKIRA:BEGIN --> ... <!-- AKIRA:END -->",
+    "user_md": "<!-- AKIRA:BEGIN --> ... <!-- AKIRA:END -->"
+  }
+}
