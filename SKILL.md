@@ -44,6 +44,12 @@ AKIRA-System-Core 是 AKIRA 系列的底盘系统。
 - Core 负责底盘、坐标轴、挂载规则、回收系统
 - Lab 负责药物资料 intake、证据等级、字段映射、单药物 skill 创建与更新
 
+与其他 AKIRA skills 的关联：
+- **akira-system-eva**：人物/视角 skill 的蒸馏工厂。当任务涉及视角同调、人物 skill 创建时，Core 提供基线结构，EVA 负责评估与产出
+- **akira-system-autoresearch**：自动迭代改进引擎。当需要对任何 AKIRA skill 做自主评估、循环改进时，Core 定义评估维度的基线，autoresearch 执行迭代
+- **akira-system-drug-skill-lab**：药物资料工厂（见上方边界说明）
+- **akira-person-*** / **akira-lsd** / **akira-datura** / **akira-amphetamine**：下游消费者。这些 skill 读取 Core 定义的坐标轴和偏移规则，在其上施加具体偏移
+
 ## 2. 核心原则
 
 1. 先底盘，后单药物。
