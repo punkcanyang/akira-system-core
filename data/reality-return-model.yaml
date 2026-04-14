@@ -1,0 +1,40 @@
+reality_return:
+  schema_version: 1
+  resistance:
+    dissociation_proneness: ""
+    slow_breathing_effect: ""
+    low_oxygen_effect: ""
+    trance_like_state_effect: ""
+    deep_entry_effect: ""
+    reality_reinterpretation_effect: ""
+  triggers:
+    drug_offset: ""
+    body_rhythm_return: ""
+    task_pressure: ""
+    trusted_other_intervention: ""
+    environmental_anchor: ""
+    verbalization: ""
+  return_process:
+    speed: ""
+    stability: ""
+    continuity: ""
+    post_return_attachment: ""
+    false_recovery_window: ""
+    reentry_after_apparent_return: ""
+    layered_peeling_pattern: ""
+  residue:
+    short_term:
+      cognitive: ""
+      emotional: ""
+      value_ordering: ""
+      social_relating: ""
+      body_rhythm: ""
+    structural:
+      cognitive: ""
+      emotional: ""
+      value_ordering: ""
+      social_relating: ""
+      body_rhythm: ""
+  notes:
+    - deep_entry_does_not_mean_never_return
+    - return_is_expected_but_residue_may_remain

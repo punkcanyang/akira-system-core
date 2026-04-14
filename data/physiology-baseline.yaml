@@ -1,0 +1,35 @@
+physiology:
+  schema_version: 1
+  circadian_rhythm:
+    baseline: ""
+    variability: ""
+    sensitivity: ""
+    recovery_pattern: ""
+    notes: ""
+  breathing_rhythm:
+    baseline: ""
+    variability: ""
+    sensitivity: ""
+    recovery_pattern: ""
+    notes: ""
+  fatigue_recovery:
+    baseline: ""
+    variability: ""
+    sensitivity: ""
+    recovery_pattern: ""
+    notes: ""
+  stress_reactivity:
+    baseline: ""
+    variability: ""
+    sensitivity: ""
+    recovery_pattern: ""
+    notes: ""
+  arousal_threshold:
+    baseline: ""
+    variability: ""
+    sensitivity: ""
+    recovery_pattern: ""
+    notes: ""
+  notes:
+    - physiology_is_separate_from_network_layer
+    - breathing_and_low_oxygen_can_affect_reality_return

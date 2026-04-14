@@ -1,0 +1,35 @@
+layers:
+  schema_version: 1
+  strongly_shiftable:
+    - arousal
+    - associative_spread
+    - inhibitory_control
+    - time_sense
+    - sensory_salience
+    - risk_sensitivity
+    - social_drive
+    - language_coherence
+    - emotion_expression
+    - impulsivity
+    - reality_attachment_strength
+  moderately_shiftable:
+    - safety_weight
+    - long_term_weighting
+    - relationship_need
+    - social_evaluation_sensitivity
+    - conflict_tolerance
+    - control_need
+    - meaning_need
+    - intent_interpretation_bias
+  anchored:
+    - core_value_tone
+    - self_continuity
+    - long_term_relationship_pattern
+    - narrative_identity_axis
+    - basic_aesthetic_meaning_structure
+    - deep_defense_structure
+rules:
+  - single_state_cannot_directly_rewrite_anchored_layer
+  - use_structural_residue_for_persistent_change
+  - do_not_mistake_temporary_shift_for_essence
+  - core_defines_boundaries_single_drug_skills_describe_relative_shift

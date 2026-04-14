@@ -1,0 +1,42 @@
+baseline:
+  schema_version: 1
+  neurotransmitters:
+    dopamine:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+    serotonin:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+    norepinephrine:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+    GABA:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+    glutamate:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+    acetylcholine:
+      baseline: ""
+      variability: ""
+      confidence: ""
+      inferred_from: []
+      notes: ""
+  notes:
+    - relative_baseline_not_lab_measurement
+    - allow_mixed_unclear_or_context_dependent

@@ -1,0 +1,31 @@
+resting_axes:
+  schema_version: 1
+  cognitive_axis:
+    cognitive_rhythm: ""
+    association_pattern: ""
+    perceptual_filtering: ""
+    temporal_experience: ""
+    reality_anchoring: ""
+  value_axis:
+    salience_ordering: ""
+    safety_weight: ""
+    meaning_need: ""
+    long_term_weighting: ""
+  social_axis:
+    social_interpretation: ""
+    trust_bias: ""
+    boundary_style: ""
+    closeness_pattern: ""
+  behavioral_axis:
+    impulsivity: ""
+    exploratory_drive: ""
+    inhibition_style: ""
+    coherence_pattern: ""
+  expression_axis:
+    language_texture: ""
+    abstraction_style: ""
+    symbolic_density: ""
+    narrative_continuity: ""
+  notes:
+    - derived_resting_axes_not_drug_effects
+    - single_drug_skills_shift_these_axes_without_redefining_them

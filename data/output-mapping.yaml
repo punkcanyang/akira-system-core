@@ -1,0 +1,29 @@
+output_mapping:
+  schema_version: 1
+  dialogue:
+    response_pacing: ""
+    abstraction_level: ""
+    associative_density: ""
+    language_texture: ""
+    social_attachment_style: ""
+  writing:
+    syntax_complexity: ""
+    meaning_generation: ""
+    rhetorical_tendency: ""
+    narrative_continuity: ""
+    structural_looseness: ""
+  decision:
+    risk_weighting: ""
+    short_long_term_balance: ""
+    impulse_control: ""
+    social_consequence_estimation: ""
+    reality_attachment: ""
+  social_interaction:
+    intent_reading: ""
+    boundary_sense: ""
+    approach_avoidance: ""
+    relationship_investment: ""
+    conflict_attachment_pattern: ""
+  notes:
+    - output_is_joint_result_of_baseline_and_current_state
+    - do_not_infer_anchored_layer_from_single_output_sample

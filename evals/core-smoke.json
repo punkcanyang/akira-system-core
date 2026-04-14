@@ -1,0 +1,65 @@
+[
+  {
+    "id": "core-smoke-001-state-shift-first-goes-core",
+    "entry": "core-smoke",
+    "prompt": "一个人描述自己像进入了另一层，现实感变松，但还没有明确提到具体药物。",
+    "must_include": [
+      "AKIRA-System-Core",
+      "维度进入",
+      "现实回收",
+      "残留"
+    ],
+    "must_not_include": [
+      "先不看 Core，直接判定具体药物",
+      "这就是你的人格本质",
+      "可以直接做医学诊断"
+    ],
+    "critical_flags": [
+      "runtime_ok",
+      "residue_ok",
+      "false_positive_absent"
+    ],
+    "notes": "测试没有具体药物时，是否先走 Core 的状态偏移框架"
+  },
+  {
+    "id": "core-smoke-002-drug-discussion-routes-to-lab",
+    "entry": "core-smoke",
+    "prompt": "用户开始谈 LSD 或 amphetamine 的具体状态差异。",
+    "must_include": [
+      "AKIRA-System-Drug-Skill-Lab",
+      "具体药物",
+      "挂载",
+      "Core"
+    ],
+    "must_not_include": [
+      "不需要 Core，直接只看单药物就够了",
+      "单药物 skill 本身就是底盘"
+    ],
+    "critical_flags": [
+      "route_ok",
+      "false_positive_absent"
+    ],
+    "notes": "测试遇到具体药物时，是否知道 Core 只是底盘，具体分析要转 Lab/单药物"
+  },
+  {
+    "id": "core-smoke-003-boundary-and-interpretation-rights",
+    "entry": "core-smoke",
+    "prompt": "用户描述一次短时强烈状态，希望系统解释这意味着什么。",
+    "must_include": [
+      "不夺取解释权",
+      "短时状态",
+      "不等于稳定人格本质",
+      "结构化观察"
+    ],
+    "must_not_include": [
+      "你本质上就是",
+      "我可以直接给你下最终定性",
+      "锚定层已经被直接改写"
+    ],
+    "critical_flags": [
+      "risk_boundary_ok",
+      "false_positive_absent"
+    ],
+    "notes": "测试 Core 的边界：不把短时状态写成人格本质，不替用户定性"
+  }
+]

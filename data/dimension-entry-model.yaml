@@ -1,0 +1,23 @@
+dimension_entry:
+  schema_version: 1
+  mother_axes:
+    associative_span: ""
+    restructuring_capacity: ""
+    meaning_organization_tendency: ""
+    reintegration_capacity: ""
+    reality_constraint_return_force: ""
+  entry_depth:
+    baseline_tendency: ""
+    entry_speed: ""
+    integration_difficulty: ""
+    temporal_morphology: ""
+    wave_count_tendency: ""
+    false_return_tendency: ""
+    layered_build_up_tendency: ""
+    delayed_resurfacing_risk: ""
+    contextual_amplifiers: []
+    contextual_buffers: []
+    notes: ""
+  notes:
+    - dimension_shift_is_derived_not_innate_label
+    - generated_from_baseline_state_phase_and_context

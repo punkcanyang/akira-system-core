@@ -1,0 +1,53 @@
+networks:
+  schema_version: 1
+  DMN:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  ECN:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  SN:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  reward_motivation:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  threat_monitoring:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  sensory_gating:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  memory_integration:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  social_cognition:
+    baseline_state: ""
+    flexibility: ""
+    overload_pattern: ""
+    coupling_or_conflict: ""
+    notes: ""
+  notes:
+    - self_boundary_not_modeled_as_separate_network_here
+    - drugs_must_reference_these_fixed_network_names_when_describing_shift

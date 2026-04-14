@@ -1,0 +1,40 @@
+state_persistence:
+  schema_version: 1
+  principles:
+    no_instant_reset_on_skill_unload: true
+    state_persists_until_offset_or_intervention: true
+    redose_and_multidrug_accumulation_must_be_modelable: true
+  temporal_morphology:
+    single_peak_only_model_is_insufficient: true
+    effect_waves:
+      supported: true
+      examples:
+        - temporary_return_to_reality_then_reentry
+        - layered_delirium_build_up_then_layered_peeling
+        - false_recovery_window_followed_by_relapse_into_state
+    required_axes:
+      - onset_profile
+      - wave_count_or_recursion_tendency
+      - wave_spacing_variability
+      - within_wave_intensity_curve
+      - false_recovery_window
+      - rebound_or_reentry_tendency
+      - cumulative_load
+      - delayed_resurfacing_risk
+  persistence_controls:
+    natural_offset:
+      description: state decays with time according to drug/state-specific shape rather than immediate detachment
+    emergency_interruption:
+      description: only strong external or medical-style interruption may sharply shorten or blunt the active state
+    residue_transition:
+      description: after active state, system moves into after_effect and residue rather than baseline snapback
+  multidrug_logic:
+    additive: true
+    phase_shift_interaction: true
+    staggered_onset_supported: true
+    notes:
+      - later doses can prolong or reshape existing wave structure
+      - second drug can deepen, flatten, fragment, or relaunch an already-decaying state
+  notes:
+    - state_persistence_is_part_of_core_runtime_logic_not_cosmetic_flavor
+    - unloading_skill_definition_does_not_equal_drug_offset
